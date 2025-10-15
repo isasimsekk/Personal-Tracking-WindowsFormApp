@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonalTracking", "PersonalTracking\PersonalTracking.csproj", "{0E718356-DCE0-464B-A2E4-54ABD657EB2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{B697D339-3086-40A9-BEE5-B37A22F22BB6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{1C311E1F-8CF3-4BD2-B23D-5783A261A2A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E718356-DCE0-464B-A2E4-54ABD657EB2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E718356-DCE0-464B-A2E4-54ABD657EB2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E718356-DCE0-464B-A2E4-54ABD657EB2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E718356-DCE0-464B-A2E4-54ABD657EB2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B697D339-3086-40A9-BEE5-B37A22F22BB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B697D339-3086-40A9-BEE5-B37A22F22BB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B697D339-3086-40A9-BEE5-B37A22F22BB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B697D339-3086-40A9-BEE5-B37A22F22BB6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C311E1F-8CF3-4BD2-B23D-5783A261A2A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C311E1F-8CF3-4BD2-B23D-5783A261A2A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C311E1F-8CF3-4BD2-B23D-5783A261A2A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C311E1F-8CF3-4BD2-B23D-5783A261A2A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2B0F00C-8040-43C4-845C-D2139B5C3DC7}
+	EndGlobalSection
+EndGlobal

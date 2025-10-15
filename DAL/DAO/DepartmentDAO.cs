@@ -1,0 +1,61 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DAL.DAO
+{
+    public class DepartmentDAO : EmployeeContext
+    {
+        public static void AddDepartment(DEPARTMENT department)
+        {
+            try
+            {
+                db.DEPARTMENTs.InsertOnSubmit(department);
+                db.SubmitChanges();
+            }
+            catch (Exception ex)
+            {
+
+                throw ex ;
+            }
+        }
+
+        public static void deleteDepartment(int ID)
+        {
+            try
+            {
+                DEPARTMENT dp = db.DEPARTMENTs.First(x => x.ID == ID);
+                db.DEPARTMENTs.DeleteOnSubmit(dp);
+                db.SubmitChanges();
+
+            }
+            catch (Exception ex)
+            {
+
+                throw ex;
+            }
+        }
+
+        public static List<DEPARTMENT> getDepartments()
+        {
+            return db.DEPARTMENTs.ToList();
+        }
+
+        public static void updateDepartment(DEPARTMENT department)
+        {
+            try
+            {
+                DEPARTMENT dp = db.DEPARTMENTs.First(x => x.ID == department.ID);
+                dp.DepartmentName = department.DepartmentName;
+                db.SubmitChanges();
+            }
+            catch (Exception ex)
+            {
+
+                throw ex;
+            }
+        }
+    }
+}
